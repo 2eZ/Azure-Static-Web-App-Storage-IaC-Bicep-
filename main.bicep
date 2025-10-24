@@ -21,7 +21,7 @@ resource staticWebApp 'Microsoft.Web/staticSites@2022-09-01' = {
     tier: 'Free'
   }
   properties: {
-    repositoryUrl: 'https://github.com/2eZ/azure-staticwebapp-project'
+    repositoryUrl: 'https://github.com/2eZ/Azure-Static-Web-App-Storage-IaC-Bicep-'
     branch: 'main'
   }
 }
